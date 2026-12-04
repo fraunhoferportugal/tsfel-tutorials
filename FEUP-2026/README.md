@@ -22,7 +22,7 @@ You can work using one of the following environments:
 
 No local installation required.
 
-![Open In Colab](update)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fraunhoferportugal/tsfel-tutorials/blob/docs/feup-2026-tutorial/FEUP-2026/TSFEL_FEUP_colab.ipynb)
 
 Open the notebook and execute the cells sequentially.
 
@@ -56,11 +56,11 @@ jupyter TSFEL_FEUP.ipynb
 
 Launch a temporary Jupyter environment directly in your browser:
 
-![Launch Binder](update)
+[![Launch Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/fraunhoferportugal/tsfel-tutorials/HEAD)
 
 After launching:
 
-1. Navigate to the repository folder containing the notebook.
+1. Navigate to `FEUP-2026/`.
 2. Open `TSFEL_FEUP.ipynb`.
 3. Execute the notebook cells sequentially.
 
