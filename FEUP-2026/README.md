@@ -32,22 +32,21 @@ Open the notebook and execute the cells sequentially.
 
 ## 🟢 Run Locally
 
-### 1. Set up a dedicated Conda environment
+### 1. Clone the tutorial branch
 ```bash
-conda create -n <environment_name> python=3.11 -y
-conda activate <environment_name>
-```
-
-### 2. Install the required libraries
-```bash
-pip install tsfel numpy pandas scikit-learn matplotlib seaborn jupyter
-```
-
-### 3. Clone the repository and launch Jupyter notebook
-```bash
-git clone https://github.com/fraunhoferportugal/tsfel-tutorials.git
+git clone --branch docs/feup-2026-tutorial https://github.com/fraunhoferportugal/tsfel-tutorials.git
 cd tsfel-tutorials/FEUP-2026
-jupyter TSFEL_FEUP.ipynb
+```
+
+### 2. Create and activate the conda environment
+```bash
+conda env create -f environment.yml
+conda activate tsfel-tutorial-feup
+```
+
+### 3. Launch Jupyter Notebook
+```bash
+jupyter notebook TSFEL_FEUP.ipynb
 ```
 
 
@@ -56,7 +55,7 @@ jupyter TSFEL_FEUP.ipynb
 
 Launch a temporary Jupyter environment directly in your browser:
 
-[![Launch Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/fraunhoferportugal/tsfel-tutorials/HEAD)
+[![Launch Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/fraunhoferportugal/tsfel-tutorials/docs/feup-2026-tutorial)
 
 After launching:
 

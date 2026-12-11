@@ -1,0 +1,12 @@
+name: tsfel-tutorial-feup
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - numpy>=2.0
+      - matplotlib>=3.9
+      - pandas>=2.2
+      - ipykernel==6.29.5
+      - scikit-learn>=1.3.1
+      - seaborn==0.13.2
+      - git+https://github.com/fraunhoferportugal/TSFEL.git@tutorial/aicoshar-mini
